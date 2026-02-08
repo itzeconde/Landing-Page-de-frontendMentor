@@ -1,24 +1,12 @@
-
+import { Navbar } from "./navbar"
 export const Header = () => {
     return (
-        <header>
+        <header className="flex justify-between">
             <a href="/">
-                <img src="/images/logo.svg" alt="Logo" />
+                <img  className="w-24 " src="/images/logo.svg" alt="Logo" />
             </a>
-            <nav>
-                <ul>
-                    <li>
-
-                    </li>
-                    <li>
-
-                    </li>
-                    <li>
-                        
-                    </li>
-
-                </ul>
-            </nav>
+            <Navbar />
+           
         </header>
     )
 }
